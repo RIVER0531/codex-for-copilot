@@ -1,0 +1,5 @@
+# PowerShell 运行时和编辑器临时文件
+*.log
+*.tmp
+.vscode/
+.idea/
